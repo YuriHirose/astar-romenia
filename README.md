@@ -19,12 +19,3 @@ Arad -> Sibiu -> Rimnicu Vilcea -> Pitesti -> Bucharest
 |---|---|
 | fase1_explorar.py | navegar nos dados |
 | ... | ... |
-
-// Anotações do Aluno
-// Até o momento pareceu simples a execução do programa...
-// Tudo deve mudar a partir de agora, que iniciarei os desafios.
-// TimeStamp: 3:57am.
-// Desafio 2 iniciado. TS 06:45am
-// D2 finalizado7:
-// To Do: Marcar Commits finais com as mensagens corretas.
-
