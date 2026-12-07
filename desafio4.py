@@ -1,0 +1,2 @@
+#Será que consigo terminar esses desafios, mesmo?
+#1- Troque [1, 2, 3] por range(1, 7). Ba ridada  6 sai Bucharest com f = 418 e mesmo assim o programa continua expandindo. O que está faltando? (É exatamente o que a fase 5 acrescenta)
