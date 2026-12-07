@@ -4,3 +4,24 @@ Busca A* de Arad a Bucareste (Russell & Norvig, cap. 3),
 feita em 6 fases na disciplina Engenharia de Software.
 
 Aluno(a): Vitor Yuri Hirose Pena
+
+## Como rodar
+    python a_estrela.py
+
+## Resultado
+
+Arad -> Sibiu -> Rimnicu Vilcea -> Pitesti -> Bucharest
+(418 km em 4 passos, igual à Figura 3.24 do livro)
+
+## Fases
+
+| Arquivo | Conteúdo |
+|---|---|
+| fase1_explorar.py | navegar nos dados |
+| ... | ... |
+
+// Anotações do Aluno
+// Até o momento pareceu simples a execução do programa...
+// Tudo deve mudar a partir de agora, que iniciarei os desafios.
+// Timestamp: 3:57am.
+
