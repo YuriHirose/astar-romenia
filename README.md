@@ -25,5 +25,6 @@ Arad -> Sibiu -> Rimnicu Vilcea -> Pitesti -> Bucharest
 // Tudo deve mudar a partir de agora, que iniciarei os desafios.
 // TimeStamp: 3:57am.
 // Desafio 2 iniciado. TS 06:45am
+// D2 finalizado7:
 // To Do: Marcar Commits finais com as mensagens corretas.
 
