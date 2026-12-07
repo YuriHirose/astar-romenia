@@ -1,0 +1,3 @@
+#Para quebrar a cabeça depois de terminar...
+#1 - Calcule o custo de Arad -> Timisoara -> Lugoj -> Mehadia -> Drobeta -> Craiova -> Pitesti -> Bucharest (733km).
+#2 - Chame mostrar_g_h_f() para esse caminho. Em que cidade o f passa de 418?
