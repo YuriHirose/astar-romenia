@@ -24,4 +24,5 @@ Arad -> Sibiu -> Rimnicu Vilcea -> Pitesti -> Bucharest
 // Até o momento pareceu simples a execução do programa...
 // Tudo deve mudar a partir de agora, que iniciarei os desafios.
 // Timestamp: 3:57am.
+// To Do: Marcar Commits finais com as mensagens corretas.
 
